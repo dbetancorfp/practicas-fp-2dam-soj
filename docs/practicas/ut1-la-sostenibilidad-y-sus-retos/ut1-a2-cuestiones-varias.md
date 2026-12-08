@@ -1,5 +1,7 @@
 # UT1-A2 - Cuestiones varias
 
+<a class="md-button md-button--primary" href="ut1-a2-cuestiones-varias.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje
